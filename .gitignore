@@ -1,0 +1,16 @@
+# Riippuvuudet
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ympäristömuuttujat ja salaisuudet
+.env
+.env.*
+!.env.example
+
+# Käyttöjärjestelmä ja editori
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
